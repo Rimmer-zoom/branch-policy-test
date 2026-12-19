@@ -1,0 +1,8 @@
+﻿name: ARC runner test
+on: workflow_dispatch
+jobs:
+  hello:
+    runs-on: aks-autoscaler-fleet
+    steps:
+      - name: Test runner
+        run: echo "Hello from self-hosted ARC runner!"
